@@ -119,7 +119,7 @@ Le PSNR et le SSIM favorisent une réponse moyenne et floue. Une complétion net
     └── ETHIQUE.md
 ```
 
-Les images brutes (`data/brut/`) et les poids (`checkpoints/`) ne sont pas versionnés. Poids entraînés : [lien Hugging Face ou Release GitHub à compléter].
+Les images brutes (`data/brut/`) et les poids (`checkpoints/`) ne sont pas versionnés. Les poids ne sont pas publiés : le notebook `00_complet_colab.ipynb` les régénère en 27,5 minutes environ sur un T4.
 
 ## Données
 
@@ -161,7 +161,7 @@ python demo/app.py
 
 Ouvrez http://127.0.0.1:7860, chargez une image, peignez la zone abîmée au pinceau, choisissez une méthode et cliquez sur Restaurer.
 
-Démo en ligne : [adresse du Space Hugging Face à compléter].
+Démo en ligne : pas de Space permanent. Le notebook `05_demo.ipynb` lance Gradio avec un lien public temporaire (`share=True`), valable 72 heures ; le guide de déploiement explique comment publier un Space Hugging Face.
 
 Les propositions sont des reconstructions plausibles, pas l'état d'origine du zellige. Voir [docs/ETHIQUE.md](docs/ETHIQUE.md).
 
@@ -175,8 +175,7 @@ Les propositions sont des reconstructions plausibles, pas l'état d'origine du z
 ## Équipe
 
 - BOUHMALA Achraf
-- [binôme à compléter]
-
-Encadrant : [à compléter]
+- BATA Ayoub
+- EL BOUDOUNTI Marwan
 
 École Marocaine des Sciences de l'Ingénieur (EMSI), module IA générative visuelle, année 2026-2027.

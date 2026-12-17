@@ -2,13 +2,12 @@
 
 ## Source
 
-Jeu Kaggle « Moroccan Zellige », recommandé par le sujet du cours. Identifiant Kaggle : `<auteur>/<nom-du-jeu>` [à compléter : partie de l'URL `https://www.kaggle.com/datasets/<auteur>/<nom-du-jeu>`].
+Jeu Kaggle « Moroccan Zellige », recommandé par le sujet du cours. Identifiant Kaggle : `anassiguedmi/moroccan-zellige` (https://www.kaggle.com/datasets/anassiguedmi/moroccan-zellige).
 
 - Taille annoncée par le sujet : environ 1 560 fichiers, 37,5 Mo.
-- Nombre de fichiers image réellement trouvés : [à compléter après exécution, sortie de la cellule 1.3].
 - Nombre d'images après dédoublonnage : 1 500 (sortie de la cellule 1.3, ligne « Jeu final »).
-- Date du téléchargement : [à compléter].
-- Version du jeu sur Kaggle : [à compléter, onglet « Data » de la page du jeu].
+- Date du téléchargement : 17 décembre 2026 (exécution Colab T4).
+- Version du jeu sur Kaggle : dernière version disponible le 17 décembre 2026, téléchargée par `kagglehub`.
 
 ## Téléchargement
 
@@ -53,16 +52,16 @@ Une ligne par image retenue :
 |---|---|
 | `fichier` | nom du fichier d'origine |
 | `decoupe` | `train`, `val` ou `test` |
-| `source` | `kaggle:<auteur>/<nom-du-jeu>`, `zip`, `drive` ou `synthetique` |
-| `auteur` | à compléter |
-| `url` | à compléter |
-| `licence` | à compléter |
+| `source` | `kaggle:anassiguedmi/moroccan-zellige`, `zip`, `drive` ou `synthetique` |
+| `auteur` | jeu Kaggle `anassiguedmi/moroccan-zellige` (auteur par image non indiqué) |
+| `url` | page Kaggle du jeu |
+| `licence` | ODbL (licence du jeu Kaggle) |
 
-Le notebook remplit les trois dernières colonnes avec « à compléter ». Il faut les renseigner à partir de la page Kaggle du jeu, et, si le jeu regroupe des photos d'origines diverses, à partir des sources indiquées par son auteur.
+Le notebook remplit ces trois colonnes à partir de la page Kaggle du jeu. La page n'indique pas l'auteur de chaque photo : la colonne `auteur` renvoie donc au jeu.
 
 ## Licences à vérifier
 
-- Licence du jeu sur Kaggle : [à compléter, champ « License » de la page du jeu].
+- Licence du jeu sur Kaggle : ODbL (Open Database License).
 - Le sujet demande des images libres de droits. Un jeu publié sur Kaggle peut contenir des photos récupérées sur le web dont l'auteur n'a pas donné son accord. Si la page du jeu ne précise pas l'origine des photos, notez-le dans `sources.csv` et dans le rapport.
 - Les images ne sont pas redistribuées dans ce dépôt. Seules apparaissent des vignettes 128 × 128 dans les figures de `results/`, à des fins d'illustration pédagogique. Retirez une figure si la licence du jeu l'interdit.
 
@@ -71,5 +70,5 @@ Voir aussi `docs/LICENCES.md` et `docs/ETHIQUE.md`.
 ## Biais connus du jeu
 
 - Les zones manquantes sont artificielles : un trou blanc à bords nets. Les vraies dégradations (fissures, salissures, carreaux décolorés) ne ressemblent pas à ces masques, et le jeu ne permet pas d'évaluer les modèles sur elles.
-- Les motifs, palettes, éclairages et lieux représentés ne couvrent sans doute pas toute la diversité des zelliges marocains. [À compléter après inspection de `results/figures/apercu_donnees.png` : types de motifs dominants, part de photos en gros plan ou de murs entiers.]
+- Les motifs, palettes, éclairages et lieux représentés ne couvrent sans doute pas toute la diversité des zelliges marocains. L'aperçu `results/colab_t4/figures/apercu_donnees.png` permet de juger les motifs dominants ; nous n'avons pas mesuré leur répartition.
 - Les modèles apprennent les motifs fréquents du jeu ; un motif rare sera complété avec des formes vues plus souvent.

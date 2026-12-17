@@ -395,7 +395,7 @@ Ce dépôt de modèle sert aussi de lien de téléchargement des poids pour le R
 
 ### 4.5 Temps de réponse sur processeur
 
-Telea répond presque immédiatement et le GAN fait un seul passage du réseau par proposition. Le PixelCNN est beaucoup plus lent : il prédit les codes manquants un par un, avec un passage complet du réseau par case de la grille 32 × 32 touchée par le masque, et recommence pour chacune des 4 propositions. Sur le processeur gratuit d'un Space, une grande zone peinte peut demander une attente longue. Mesurez ce temps avant la soutenance et notez-le dans le rapport : [à compléter après mesure sur le Space]. Pour la présentation en direct, peignez une zone modeste, ou montrez le GAN puis lancez le PixelCNN pendant que vous commentez.
+Telea répond presque immédiatement et le GAN fait un seul passage du réseau par proposition. Le PixelCNN est beaucoup plus lent : il prédit les codes manquants un par un, avec un passage complet du réseau par case de la grille 32 × 32 touchée par le masque, et recommence pour chacune des 4 propositions. Sur le processeur gratuit d'un Space, une grande zone peinte peut demander une attente longue. Mesurez ce temps avant la soutenance et notez-le dans le rapport. Repère : 303 ms par image sur le GPU T4 de Colab, donc nettement plus sur un processeur. Pour la présentation en direct, peignez une zone modeste, ou montrez le GAN puis lancez le PixelCNN pendant que vous commentez.
 
 ## 5. Lancer la démo en local
 

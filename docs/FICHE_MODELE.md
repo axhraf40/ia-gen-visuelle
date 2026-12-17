@@ -7,11 +7,11 @@ Fiche rédigée sur le modèle des « model cards » (Mitchell et al., 2019). Le
 | Champ | Valeur |
 |---|---|
 | Nom | Inpainting de zelliges : GAN U-Net et VQ-VAE + PixelCNN, comparés à Telea |
-| Auteurs | BOUHMALA Achraf, [binôme à compléter] ; encadrant : [à compléter] |
+| Auteurs | BOUHMALA Achraf, BATA Ayoub, EL BOUDOUNTI Marwan |
 | Cadre | Projet étudiant, EMSI, 5e année IA & Data Science, module IA générative visuelle, 2026-2027 |
 | Version | v1.0, entraînement du 17/12/2026 sur Colab (GPU T4) |
 | Code | `notebooks/00_complet_colab.ipynb` (ou `notebooks/01_donnees.ipynb` à `05_demo.ipynb`), `src/` |
-| Poids | `checkpoints/gan_generateur.pt`, `vqvae.pt`, `pixelcnn.pt` ; lien de téléchargement : [à compléter] |
+| Poids | `checkpoints/gan_generateur.pt`, `vqvae.pt`, `pixelcnn.pt` ; non publiés, régénérés par le notebook (27,5 min sur T4) |
 | Licence | voir `docs/LICENCES.md` |
 
 ## Ce que fait le modèle
@@ -96,7 +96,7 @@ Exemples visuels : `results/exemples/exemples_{carre,irregulier,central}_20.png`
 - Résolution de 128 × 128 : les fines lignes de séparation entre les tesselles et les petits détails disparaissent.
 - Le PSNR et le SSIM récompensent les complétions floues proches de la moyenne. Une complétion nette mais différente de l'original peut obtenir un mauvais score. Ces métriques comparent à une seule vérité, alors que plusieurs complétions peuvent être justes pour un motif symétrique.
 - La diversité du GAN repose sur le dropout. Isola et al. (2017) indiquent que ce mécanisme ne produit qu'une faible variabilité ; mesure obtenue : La diversité entre les quatre propositions vaut 0,003 pour le GAN et 0,103 pour le VQ-VAE + PixelCNN. Le VQ-VAE + PixelCNN varie donc 33 fois plus que le GAN.
-- Le PixelCNN prédit les codes un par un : une passe du réseau par case inconnue, multipliée par le nombre de propositions. Il est nettement plus lent que les deux autres méthodes, surtout sur processeur. Temps mesuré dans le notebook (colonne `ms_par_image`) : 10,6 ms pour Telea, 1,6 ms pour le GAN, 303 ms pour le VQ-VAE + PixelCNN, par image. Sur le Space Hugging Face : [à compléter après mesure sur le Space].
+- Le PixelCNN prédit les codes un par un : une passe du réseau par case inconnue, multipliée par le nombre de propositions. Il est nettement plus lent que les deux autres méthodes, surtout sur processeur. Temps mesuré dans le notebook (colonne `ms_par_image`) : 10,6 ms pour Telea, 1,6 ms pour le GAN, 303 ms pour le VQ-VAE + PixelCNN, par image. Pas encore mesuré sur un Space Hugging Face, la démo n'étant pas déployée en permanence.
 - Le PixelCNN avance dans l'ordre de lecture. Pour les grands trous centraux, les codes du bas du trou sont tirés en dernier ; le réseau de conditionnement voit la partie visible sous le trou, mais une incohérence avec le bord inférieur reste possible.
 - Les trous d'évaluation sont des zones blanches artificielles à bords nets. Les performances sur de vraies dégradations (fissures, taches, décoloration) ne sont pas mesurées.
 - Petit jeu de données (1 500 images au plus) : les motifs rares sont mal appris et risquent d'être remplacés par des motifs fréquents.

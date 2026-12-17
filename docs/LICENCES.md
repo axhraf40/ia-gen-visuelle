@@ -23,7 +23,7 @@ Le code a été écrit pour ce projet ; aucun fichier n'a été copié depuis le
 
 | Élément | Licence | Statut |
 |---|---|---|
-| Jeu Kaggle « Moroccan Zellige » (`<auteur>/<nom-du-jeu>`) | [à compléter : champ « License » de la page Kaggle] | à vérifier |
+| Jeu Kaggle « Moroccan Zellige » (`anassiguedmi/moroccan-zellige`) | ODbL (Open Database License) | vérifié sur la page Kaggle |
 | Photos individuelles du jeu | dépend de leur origine ; colonnes `auteur`, `url`, `licence` de `data/sources.csv` | à vérifier image par image si le jeu ne fixe pas une licence commune |
 | Motifs synthétiques (`SOURCE_DONNEES = "synthetique"`) | générés par notre code, même licence que le code | aucun droit tiers |
 
