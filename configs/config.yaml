@@ -1,0 +1,25 @@
+taille_image: 128
+max_images: 1500
+part_train: 0.7
+part_val: 0.15
+part_test: 0.15
+ratios_masque: [0.1, 0.2, 0.4]
+types_masque: ['carre', 'irregulier', 'central']
+batch: 32
+gan_epoques: 60
+gan_lr: 0.0002
+gan_lambda_l1: 100.0
+vq_epoques: 60
+vq_lr: 0.001
+vq_codes: 512
+vq_dim: 64
+vq_beta: 0.25
+pcnn_epoques: 60
+pcnn_lr: 0.0003
+pcnn_dim: 128
+pcnn_couches: 12
+pcnn_batch: 32
+temperature: 1.0
+n_propositions: 4
+n_images_diversite: 30
+graine: 42

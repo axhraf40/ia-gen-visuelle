@@ -1,0 +1,4 @@
+methode,carre,central,irregulier
+GAN U-Net,20.45,21.05,19.76
+Telea (OpenCV),19.94,20.54,20.0
+VQ-VAE + PixelCNN,17.23,17.88,16.53

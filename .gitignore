@@ -1,0 +1,26 @@
+# Images brutes : licences à vérifier, retéléchargeables avec data/telecharger_donnees.py
+data/brut/
+
+# Jeu préparé par notebooks/01_donnees.ipynb (régénérable)
+data/jeu_128.npz
+
+# Poids des modèles : trop lourds pour Git, publiés sur Hugging Face ou en Release
+checkpoints/
+*.pt
+*.pth
+
+# Archives produites par le notebook
+*.zip
+
+# Python et Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environnements virtuels
+venv/
+.venv/
+
+# Secrets
+kaggle.json
+.env

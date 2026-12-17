@@ -1,0 +1,1 @@
+Un zellige abîmé, quatre façons de le compléter. Notre projet d'IA générative visuelle compare Telea, un GAN U-Net et un VQ-VAE + PixelCNN sur 9 formes de trous, avec un notebook Colab et une démo Gradio où l'on peint la zone à restaurer. Images de ce test : motifs synthétiques sur CPU, les résultats sur les vrais zelliges arrivent après l'entraînement sur Colab.

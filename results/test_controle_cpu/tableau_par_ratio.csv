@@ -1,0 +1,6 @@
+,PSNR,PSNR,PSNR
+ratio,10,20,40
+methode,,,
+GAN U-Net,23.096,20.612,17.564
+Telea (OpenCV),23.283,20.163,17.032
+VQ-VAE + PixelCNN,20.346,17.34,13.948

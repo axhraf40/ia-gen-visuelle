@@ -1,0 +1,4 @@
+methode,parametres_M,entrainement_min
+Telea (OpenCV),0.0,0.0
+GAN U-Net,16.66,6.43
+VQ-VAE + PixelCNN,7.51,21.04

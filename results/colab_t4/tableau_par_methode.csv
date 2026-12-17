@@ -1,0 +1,4 @@
+methode,PSNR,SSIM,LPIPS,L1_trou,diversite,ms_par_image
+GAN U-Net,19.207,0.781,0.232,0.201,0.003,1.615
+Telea (OpenCV),18.72,0.776,0.242,0.212,0.0,10.555
+VQ-VAE + PixelCNN,16.015,0.745,0.154,0.28,0.103,302.53

@@ -1,0 +1,13 @@
+# Dépendances du projet (notebook, src/ et démo).
+# Versions minimales, sans épinglage strict.
+torch>=2.1
+torchvision>=0.16
+numpy>=1.24
+pandas>=2.0
+opencv-python-headless>=4.8
+scikit-image>=0.21
+matplotlib>=3.7
+pillow>=10.0
+lpips>=0.1.4
+gradio>=4.44
+kagglehub>=0.2.5

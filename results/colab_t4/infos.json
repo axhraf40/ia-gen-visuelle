@@ -1,0 +1,12 @@
+{
+ "n_images": 1500,
+ "n_train": 1050,
+ "n_val": 225,
+ "n_test": 225,
+ "duree_gan_min": 6.431440909703572,
+ "duree_vq_min": 2.612663666407267,
+ "duree_pcnn_min": 18.423137013117472,
+ "duree_min": 27.467241589228312,
+ "memoire_gpu_go": 2.39399424,
+ "gpu": "Tesla T4"
+}
